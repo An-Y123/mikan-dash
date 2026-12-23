@@ -1,0 +1,9 @@
+# 本地临时文件、分享包与迁移保留的下载物（不随仓库上传）
+_downloads/
+_verify/
+.screenshots/
+.trae-html-share-packages/
+edge-profile/
+*.log
+Thumbs.db
+.DS_Store
